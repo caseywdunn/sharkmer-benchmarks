@@ -1,0 +1,33 @@
+{
+  "verification": "passed",
+  "invocations": 80,
+  "samples": 10,
+  "records": 287,
+  "hashers": [
+    "ahash",
+    "fxhash"
+  ],
+  "threads": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "all_count_fingerprints_agree": true,
+  "selected_input_sha256": {
+    "SRR9278435": "94a07ac12cba3e0fd80f975258bf5c00b465f2f050584661a6842ba8dd4cec38",
+    "SRR25099394": "a7f8dca822143ba2243793defcf0dae2930cd50d447c1d11e1d99b8d6f812dc5",
+    "SRR8617500": "7b7419311339dbb1f3d6930bca01446a5849040e240a35df2f18e928deac4e62",
+    "SRR17535371": "705280f28088ba6c1dd9f3431f09d8a249fde500327bbc339c80563ab5bac524",
+    "SRR22396603": "c3e12ff19f335caaddc32445db2f4026a69d2eb946bd44a8f843bf69d4d4360e",
+    "SRR31887760": "d75f6787b72b2b5b7f300ee6edced1b30cb4f0ef6d2227aaf77ab561eb21376e",
+    "SRR1057608": "1a8d710edba8aea5721e4ce93fa8069ea5a2c73a123e4e3e901984558050bf63",
+    "SRR27962769": "7b835006447b32b5d89edf02fffcb5e1beb649a9ea41faa46ef5c155bba99e44",
+    "SRR25378184": "2893a150be27831fda1d949ad6e5716a1dbba6f1df376f42bc27b2b5cec6b7fa",
+    "ERR14009273": "31dfe3c4a32e97aa93621a925531d07aa3b9e5e19325e3adeaafcc38edd272f1"
+  },
+  "matrix_sha256": "8328f7372e3b2f3b2781d092c93ad143f1f164270142a0f5f54dda3e23cbcf0e",
+  "verifier_sha256": "fbe2a46ca9606c740dab73fff6f812c4df20ff4ce15fccbc0e220fdcb2a5c28a",
+  "inventory_verifier_sha256": "41086acd8f84f1fc5f607a9af744a1291c324327a83bfda5c676f5857a1864bd",
+  "scope": "independent raw-artifact/count/record/mode audit; performance acceptance is separate"
+}

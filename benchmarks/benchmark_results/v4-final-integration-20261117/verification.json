@@ -1,0 +1,294 @@
+{
+  "status": "passed",
+  "completed_at_utc": "2026-11-18T01:32:28.730072+00:00",
+  "gates": {
+    "source_unchanged": true,
+    "quality_and_public_help": true,
+    "development_metadata": true,
+    "normal_defaults_and_refusals": true,
+    "publication_recovery": true,
+    "application_compatibility": true,
+    "beyond_budget_count_replay_pcr": true,
+    "large_panel_rollback_refusal": true,
+    "large_panel_backup_refusal": true,
+    "paired_performance": true,
+    "thread_hasher_matrix": true
+  },
+  "jobs": {
+    "full": 33670486,
+    "paired": 33728982,
+    "normal": 33670508,
+    "publication": 33671789,
+    "matrix": 33729032,
+    "compatibility": 33670809,
+    "metadata": 33671393,
+    "bounded_pipeline": 33673929,
+    "cancelled_initial_summary": 33671422,
+    "initial_publication": 33670507,
+    "large_panel_restore": 33673928,
+    "large_panel_backup": 33674709,
+    "initial_large_panel_restore": 33672079,
+    "cancelled_initial_backup": 33672159,
+    "cancelled_second_summary": 33672464,
+    "bounded_pipeline_execution": 33671777,
+    "large_panel_restore_execution": 33672552,
+    "prior_restore_audits": [
+      33673008,
+      33673412
+    ],
+    "cancelled_backup_attempts": [
+      33672159,
+      33672556,
+      33673415
+    ],
+    "cancelled_summary_attempts": [
+      33671422,
+      33672464,
+      33672806,
+      33673902
+    ],
+    "failed_backup_fixture": 33674093,
+    "prior_bounded_audits": [
+      33673362
+    ],
+    "paired_execution": 33670506,
+    "initial_matrix_cancelled": 33670510,
+    "initial_summary": 33675025
+  },
+  "source_bindings_sha256": "32b9c57fd2ae653564460ec35c4233a71e56c59d7560457b279202536fcf1595",
+  "source_files": 191,
+  "performance": {
+    "samples": [
+      {
+        "accession": "SRR9278435",
+        "medians": {
+          "baseline": {
+            "wall_s": 46.85,
+            "rss_bytes": 4568670208,
+            "allocator_peak_bytes": 4563459127,
+            "finalize_s": 8.061338424
+          },
+          "candidate": {
+            "wall_s": 32.05,
+            "rss_bytes": 3429081088,
+            "allocator_peak_bytes": 3422617182,
+            "finalize_s": 0.000281904
+          }
+        },
+        "wall_ratio": 0.6840981856990394,
+        "wall_limit_s": 49.1925,
+        "rss_limit_bytes": 4660043612.16,
+        "wall_passed": true,
+        "rss_passed": true
+      },
+      {
+        "accession": "SRR25099394",
+        "medians": {
+          "baseline": {
+            "wall_s": 41.48,
+            "rss_bytes": 4568948736,
+            "allocator_peak_bytes": 4563459143,
+            "finalize_s": 7.83471939
+          },
+          "candidate": {
+            "wall_s": 30.61,
+            "rss_bytes": 3429298176,
+            "allocator_peak_bytes": 3422617204,
+            "finalize_s": 0.000318328
+          }
+        },
+        "wall_ratio": 0.7379459980713597,
+        "wall_limit_s": 43.554,
+        "rss_limit_bytes": 4660327710.72,
+        "wall_passed": true,
+        "rss_passed": true
+      },
+      {
+        "accession": "SRR8617500",
+        "medians": {
+          "baseline": {
+            "wall_s": 46.07,
+            "rss_bytes": 4568928256,
+            "allocator_peak_bytes": 4563459127,
+            "finalize_s": 6.899328337
+          },
+          "candidate": {
+            "wall_s": 32.61,
+            "rss_bytes": 3429154816,
+            "allocator_peak_bytes": 3422617182,
+            "finalize_s": 0.000211795
+          }
+        },
+        "wall_ratio": 0.7078359018884306,
+        "wall_limit_s": 48.3735,
+        "rss_limit_bytes": 4660306821.12,
+        "wall_passed": true,
+        "rss_passed": true
+      },
+      {
+        "accession": "SRR17535371",
+        "medians": {
+          "baseline": {
+            "wall_s": 0.64,
+            "rss_bytes": 23162880,
+            "allocator_peak_bytes": 17883536,
+            "finalize_s": 0.008119902
+          },
+          "candidate": {
+            "wall_s": 0.65,
+            "rss_bytes": 19685376,
+            "allocator_peak_bytes": 13610470,
+            "finalize_s": 0.000192056
+          }
+        },
+        "wall_ratio": 1.015625,
+        "wall_limit_s": 0.6900000000000001,
+        "rss_limit_bytes": 39940096,
+        "wall_passed": true,
+        "rss_passed": true
+      },
+      {
+        "accession": "SRR22396603",
+        "medians": {
+          "baseline": {
+            "wall_s": 36.33,
+            "rss_bytes": 4568506368,
+            "allocator_peak_bytes": 4563456814,
+            "finalize_s": 7.275785675
+          },
+          "candidate": {
+            "wall_s": 24.89,
+            "rss_bytes": 3429216256,
+            "allocator_peak_bytes": 3422615742,
+            "finalize_s": 0.000196235
+          }
+        },
+        "wall_ratio": 0.6851087255711533,
+        "wall_limit_s": 38.1465,
+        "rss_limit_bytes": 4659876495.36,
+        "wall_passed": true,
+        "rss_passed": true
+      },
+      {
+        "accession": "SRR31887760",
+        "medians": {
+          "baseline": {
+            "wall_s": 61.7,
+            "rss_bytes": 2287370240,
+            "allocator_peak_bytes": 2281766333,
+            "finalize_s": 3.990657621
+          },
+          "candidate": {
+            "wall_s": 41.84,
+            "rss_bytes": 1718083584,
+            "allocator_peak_bytes": 1711353961,
+            "finalize_s": 0.00024061
+          }
+        },
+        "wall_ratio": 0.6781199351701783,
+        "wall_limit_s": 64.78500000000001,
+        "rss_limit_bytes": 2333117644.8,
+        "wall_passed": true,
+        "rss_passed": true
+      },
+      {
+        "accession": "SRR1057608",
+        "medians": {
+          "baseline": {
+            "wall_s": 42.97,
+            "rss_bytes": 2287239168,
+            "allocator_peak_bytes": 2281766296,
+            "finalize_s": 3.688133751
+          },
+          "candidate": {
+            "wall_s": 34.3,
+            "rss_bytes": 1718472704,
+            "allocator_peak_bytes": 1711353676,
+            "finalize_s": 0.000277012
+          }
+        },
+        "wall_ratio": 0.7982313241796601,
+        "wall_limit_s": 45.1185,
+        "rss_limit_bytes": 2332983951.36,
+        "wall_passed": true,
+        "rss_passed": true
+      },
+      {
+        "accession": "SRR27962769",
+        "medians": {
+          "baseline": {
+            "wall_s": 102.8,
+            "rss_bytes": 4569239552,
+            "allocator_peak_bytes": 4563467685,
+            "finalize_s": 8.882799154
+          },
+          "candidate": {
+            "wall_s": 70.68,
+            "rss_bytes": 3429617664,
+            "allocator_peak_bytes": 3422629985,
+            "finalize_s": 0.000272586
+          }
+        },
+        "wall_ratio": 0.6875486381322958,
+        "wall_limit_s": 107.94,
+        "rss_limit_bytes": 4660624343.04,
+        "wall_passed": true,
+        "rss_passed": true
+      },
+      {
+        "accession": "SRR25378184",
+        "medians": {
+          "baseline": {
+            "wall_s": 56.39,
+            "rss_bytes": 4568666112,
+            "allocator_peak_bytes": 4563460700,
+            "finalize_s": 6.436747611
+          },
+          "candidate": {
+            "wall_s": 38.15,
+            "rss_bytes": 3429253120,
+            "allocator_peak_bytes": 3422620929,
+            "finalize_s": 0.000248226
+          }
+        },
+        "wall_ratio": 0.676538393332151,
+        "wall_limit_s": 59.209500000000006,
+        "rss_limit_bytes": 4660039434.24,
+        "wall_passed": true,
+        "rss_passed": true
+      },
+      {
+        "accession": "ERR14009273",
+        "medians": {
+          "baseline": {
+            "wall_s": 25.52,
+            "rss_bytes": 2286911488,
+            "allocator_peak_bytes": 2281759324,
+            "finalize_s": 3.116185312
+          },
+          "candidate": {
+            "wall_s": 19.82,
+            "rss_bytes": 1717989376,
+            "allocator_peak_bytes": 1711344897,
+            "finalize_s": 0.000221243
+          }
+        },
+        "wall_ratio": 0.7766457680250783,
+        "wall_limit_s": 26.796,
+        "rss_limit_bytes": 2332649717.76,
+        "wall_passed": true,
+        "rss_passed": true
+      }
+    ],
+    "geomean_wall_ratio": 0.7390643639496975,
+    "performance_gates_passed": true,
+    "scope": "paired two-thread performance and all-entry count fingerprints; thread/build agreement is a separate gate"
+  },
+  "release_ritual_started": false,
+  "remaining": [
+    "Git/CI integration",
+    "explicit release approval"
+  ],
+  "biological_scope": "#129 user-deferred to v4.1",
+  "raw_records": "tmp/v4-final-integration-20261117"
+}
